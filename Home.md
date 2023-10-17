@@ -65,4 +65,36 @@
 
 ## Instalación de Lenguaje Python
 ### Instalación de Python
+1. Primeramente entramos a la paguina oficial de Python.
+
+![](https://github.com/MathiusMendoza/Taller0001/blob/main/Imagen1Py.png)
+
+2. Seguidamente damos click en descargas o tambien Downloads..
+
+![](https://github.com/MathiusMendoza/Taller0001/blob/main/Imagen2Py.png)
+
+3. Una ves este las descarga damos click en abrir la misma..
+
+![](https://github.com/MathiusMendoza/Taller0001/blob/main/Imagen3Py.png)
+
+4. Una ves abierta la descarga damos click en ejecutar para iniciar con la instalacion.
+
+![](https://github.com/MathiusMendoza/Taller0001/blob/main/Imagen4Py.png)
+
+5. A continuacion saldran dos opciones de instalacion.. damos click en Instalar Ahora.
+
+![](https://github.com/MathiusMendoza/Taller0001/blob/main/Imagen5Py.png)
+
+6. Visualizaremos como cargan los archivos del programa.
+
+![](https://github.com/MathiusMendoza/Taller0001/blob/main/Imagen5Py.png)
+
+7. A continuacion abriremos la app para ver si funciona corectamente..
+
+![](https://github.com/MathiusMendoza/Taller0001/blob/main/Imagen7Py.png)
+
+8.Finalmente escribimos "Soy Principiante" como ejemplo.
+
+![](https://github.com/MathiusMendoza/Taller0001/blob/main/Imagen8Py.png)
+
 ### Instalación de SublimeText
