@@ -113,3 +113,38 @@
 ![](https://github.com/MathiusMendoza/Taller0001/blob/main/Imagen8Py.png)
 
 ### Instalación de SublimeText
+1. Como paso principal ingresamos al enlace de descarga SublimeText.
+
+https://github.com/MathiusMendoza/Taller0001/blob/main/Imagen1S.png
+
+2. Una ves la descarga este lista, procedemos a abrirla..
+
+![](https://github.com/MathiusMendoza/Taller0001/blob/main/Imagen2S.png)
+
+3. Revisamos correctamente donde se ascentara la descarga y damos en Next.
+
+![](https://github.com/MathiusMendoza/Taller0001/blob/main/Imagen3S.png)
+
+4. Aceptamos los terminos y seguimos en Next.
+
+![](https://github.com/MathiusMendoza/Taller0001/blob/main/Imagen4S.png)
+
+5. Aparecera una ventana diciendo Install, daremos click ahi..
+
+![](https://github.com/MathiusMendoza/Taller0001/blob/main/Imagen5S.png)
+
+6. Finalmente termian la descarga y damos click en Finish.
+
+![](https://github.com/MathiusMendoza/Taller0001/blob/main/Imagen7S.png)
+
+7. Aparecera una nueva ventana con los caracteres descarngando de la misma, esperamos unos segundos..
+
+![](https://github.com/MathiusMendoza/Taller0001/blob/main/Imagen8S.png)
+
+8. Finalmente saldra la ventaana lista para empezar a codificar en la misma.
+
+![](https://github.com/MathiusMendoza/Taller0001/blob/main/Imagen9S.png)
+
+
+
+
