@@ -55,6 +55,7 @@
 ![](https://github.com/MathiusMendoza/Taller0001/blob/main/Imagen10Net.png)
 
 11. Esperamos a que termine la descarga...
+
 ![](https://github.com/MathiusMendoza/Taller0001/blob/main/Imagen11Net.png)
 
 12. Finalmente damos click en Finish asi terminando con nuestra descarga.
