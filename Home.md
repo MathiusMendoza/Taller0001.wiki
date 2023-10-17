@@ -115,7 +115,7 @@
 ### Instalación de SublimeText
 1. Como paso principal ingresamos al enlace de descarga SublimeText.
 
-https://github.com/MathiusMendoza/Taller0001/blob/main/Imagen1S.png
+![](https://github.com/MathiusMendoza/Taller0001/blob/main/Imagen9S.png)
 
 2. Una ves la descarga este lista, procedemos a abrirla..
 
@@ -145,6 +145,5 @@ https://github.com/MathiusMendoza/Taller0001/blob/main/Imagen1S.png
 
 ![](https://github.com/MathiusMendoza/Taller0001/blob/main/Imagen9S.png)
 
-
-
+Final de la Presentación.
 
