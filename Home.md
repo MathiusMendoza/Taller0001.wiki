@@ -50,6 +50,7 @@
 ![](https://github.com/MathiusMendoza/Taller0001/blob/main/Imagen8Net.png)
 
 9. En este apartado visualizaremos en donde se colocara la descarga de la misma, recordar donde se ubica para futuros usos.
+
 ![](https://github.com/MathiusMendoza/Taller0001/blob/main/Imagen9Net.png)
 
 10. A continuacion damos el paso a Instalar los componentes del mismo..
