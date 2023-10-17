@@ -28,7 +28,7 @@
 
 2. A continuacion buscamos la version y el sistema que tenemos para poder iniciar con la descarga, en mi caso sera Windows.
 
-![](https://github.com/MathiusMendoza/Taller0001/blob/main/Imagen2Net.png)
+ ![](https://github.com/MathiusMendoza/Taller0001/blob/main/Imagen2Net.png)
 
 3. Hacemos click en el enlace de descarga..
 ![](https://github.com/MathiusMendoza/Taller0001/blob/main/Imagen3Net.png)
