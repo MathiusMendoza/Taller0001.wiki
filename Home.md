@@ -42,6 +42,7 @@
 ![](https://github.com/MathiusMendoza/Taller0001/blob/main/Imagen6Net.png)
 
 7. Seguimos dando next..
+
 ![](https://github.com/MathiusMendoza/Taller0001/blob/main/Imagen7Net.png)
 
 8. Aceptamos los terminos de condicion para seguir con la descarga..
